@@ -3,7 +3,7 @@ import { Section } from '../ui/Section'
 
 const facts = [
   { term: 'Onde estou', value: profile.location },
-  { term: 'Estudo', value: 'ADS no IFBA' },
+  { term: 'Estudo', value: 'ADS no IFBA, finalizando o 3º semestre' },
   { term: 'Foco atual', value: 'Java e back-end' },
   { term: 'Inglês', value: 'Nível B2' },
 ]

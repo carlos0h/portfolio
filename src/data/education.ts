@@ -1,7 +1,7 @@
 export const education = {
   course: 'Análise e Desenvolvimento de Sistemas',
   institution: 'IFBA, Instituto Federal da Bahia',
-  status: 'Em andamento',
+  status: 'Finalizando o 3º semestre',
 }
 
 export const courses = [

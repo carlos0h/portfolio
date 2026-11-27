@@ -7,8 +7,8 @@ export const profile: Profile = {
     'Estudante de Análise e Desenvolvimento de Sistemas, interessado em construir soluções através da tecnologia. Atualmente aprofundando meus conhecimentos em desenvolvimento back-end, Java, banco de dados e explorando o universo da Inteligência Artificial e Cybersecurity.',
   location: 'Irecê, Bahia',
   github: 'https://github.com/carlos0h',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/carlos-henrique-junior-bb97403a1',
   email: 'chbispowork@gmail.com',
-  openToOpportunities: false,
+  openToOpportunities: true,
   resumeFile: '',
 }
